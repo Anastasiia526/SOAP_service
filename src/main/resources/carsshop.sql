@@ -64,29 +64,29 @@ values (1, 1),
 create table translateInfo
 (
     id int not null primary key auto_increment,
-    nameEnglish varchar(100),
-    nameUkrainian varchar(100)
+    en_word varchar(100),
+    ua_word varchar(100)
 );
 
 drop table translateinfo;
 
-insert into translateinfo (nameEnglish, nameUkrainian) values ('World', 'Світ');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Spring', 'Весна');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Buds', 'Бруньки');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Stream', 'Струмок');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Snowdrop', 'Підсніжник');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('April', 'Квітень');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Warmth', 'Тепло');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Bloom', 'Цвітіння');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Thaw', 'Відлига');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Birds', 'Птахи');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Sun', 'Сонце');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('May', 'Травень');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Vacation', 'Відпустка');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Sea', 'Море');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Beach', 'Пляж');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('River', 'Річка');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Swimming', 'Купання');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Sunbathing', 'Засмага');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Berries', 'Ягоди');
-insert into translateinfo (nameEnglish, nameUkrainian) values ('Fruits', 'Фрукти');
+insert into translateinfo (en_word, ua_word) values ('World', 'Світ');
+insert into translateinfo (en_word, ua_word) values ('Spring', 'Весна');
+insert into translateinfo (en_word, ua_word) values ('Buds', 'Бруньки');
+insert into translateinfo (en_word, ua_word) values ('Stream', 'Струмок');
+insert into translateinfo (en_word, ua_word) values ('Snowdrop', 'Підсніжник');
+insert into translateinfo (en_word, ua_word) values ('April', 'Квітень');
+insert into translateinfo (en_word, ua_word) values ('Warmth', 'Тепло');
+insert into translateinfo (en_word, ua_word) values ('Bloom', 'Цвітіння');
+insert into translateinfo (en_word, ua_word) values ('Thaw', 'Відлига');
+insert into translateinfo (en_word, ua_word) values ('Birds', 'Птахи');
+insert into translateinfo (en_word, ua_word) values ('Sun', 'Сонце');
+insert into translateinfo (en_word, ua_word) values ('May', 'Травень');
+insert into translateinfo (en_word, ua_word) values ('Vacation', 'Відпустка');
+insert into translateinfo (en_word, ua_word) values ('Sea', 'Море');
+insert into translateinfo (en_word, ua_word) values ('Beach', 'Пляж');
+insert into translateinfo (en_word, ua_word) values ('River', 'Річка');
+insert into translateinfo (en_word, ua_word) values ('Swimming', 'Купання');
+insert into translateinfo (en_word, ua_word) values ('Sunbathing', 'Засмага');
+insert into translateinfo (en_word, ua_word) values ('Berries', 'Ягоди');
+insert into translateinfo (en_word, ua_word) values ('Fruits', 'Фрукти');
